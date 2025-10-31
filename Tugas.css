@@ -1,0 +1,163 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header, footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0b8457;
+  color: white;
+}
+
+main {
+  padding: 20px;
+}
+
+/* ===== RUBIK ===== */
+.rubik {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+}
+.row {
+  display: flex;
+  gap: 5px;
+}
+.cube {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #000;
+}
+.red { background: red; }
+.blue { background: blue; }
+.yellow { background: yellow; }
+.green { background: green; }
+.orange { background: orange; }
+.white { background: white; }
+
+/* ===== FLAG ===== */
+.flags {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.flag {
+  width: 150px;
+  height: 100px;
+  position: relative;
+  border: 1px solid #000;
+}
+
+/* Bendera Georgia */
+.georgia {
+  background: white;
+  position: relative;
+}
+.cross-vertical, .cross-horizontal {
+  position: absolute;
+  background: red;
+}
+.cross-vertical {
+  width: 20%;
+  height: 100%;
+  left: 40%;
+}
+.cross-horizontal {
+  height: 20%;
+  width: 100%;
+  top: 40%;
+}
+.mini-cross {
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  background: red;
+}
+.top-left { top: 10px; left: 10px; }
+.top-right { top: 10px; right: 10px; }
+.bottom-left { bottom: 10px; left: 10px; }
+.bottom-right { bottom: 10px; right: 10px; }
+
+/* Bendera Indonesia */
+.indonesia .top {
+  height: 50%;
+  background: red;
+}
+.indonesia .bottom {
+  height: 50%;
+  background: white;
+}
+
+/* Bendera Jepang */
+.japan {
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.japan .circle {
+  width: 40px;
+  height: 40px;
+  background: red;
+  border-radius: 50%;
+}
+
+/* ===== SEMANTIC TZU CHI PAGE ===== */
+.school-header {
+  background-color: #007a5c;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+.school-header nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+.school-header nav ul li {
+  margin: 0 15px;
+}
+.school-header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+article {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+aside {
+  background: #d9f2e6;
+  padding: 15px;
+  border-radius: 10px;
+}
+.school-footer {
+  margin-top: 20px;
+  background-color: #0b8457;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* ===== LOGO TZU CHI ===== */
+.logo-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 60px;
+  height: auto;
+}
